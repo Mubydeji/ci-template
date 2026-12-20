@@ -36,4 +36,5 @@ Optional local hooks: `pip install pre-commit && pre-commit install --hook-type 
 ## Notes
 
 - Versions are pinned (pytest 9.2.0, gitleaks 8.30.1). Recheck them when you start a new repo.
+- Licence: MIT.
 - gitleaks uses its default rules. Add an allowlist in `.gitleaks.toml` only with a written reason.
